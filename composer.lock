@@ -11833,12 +11833,12 @@
             "version": "v0.7.10",
             "source": {
                 "type": "git",
-                "url": "https://github.com/laravel/cloud-cli.git",
+                "url": "https://github.com/laravel/cloud-cli-php.git",
                 "reference": "b01180e1eb0c3b98dd9ddec181440060a34e233b"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/laravel/cloud-cli/zipball/b01180e1eb0c3b98dd9ddec181440060a34e233b",
+                "url": "https://api.github.com/repos/laravel/cloud-cli-php/zipball/b01180e1eb0c3b98dd9ddec181440060a34e233b",
                 "reference": "b01180e1eb0c3b98dd9ddec181440060a34e233b",
                 "shasum": ""
             },
@@ -11895,6 +11895,7 @@
                 "issues": "https://github.com/laravel/cloud-cli/issues",
                 "source": "https://github.com/laravel/cloud-cli"
             },
+            "abandoned": "https://www.npmjs.com/package/@laravel/cloud-cli",
             "time": "2026-11-25T16:55:51+00:00",
             "published-time": "2026-11-25T16:56:01+00:00"
         },
